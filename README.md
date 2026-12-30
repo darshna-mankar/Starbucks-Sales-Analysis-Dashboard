@@ -31,7 +31,7 @@ The dashboard provides interactive visualizations to help understand key busines
 To analyze Starbucks sales data, identify business trends, understand product performance, and present meaningful insights through an interactive dashboard.
 
 📷 Dashboard Preview
-
+Starbucks Sales Dashboard images - dashboard_img.png
 
 💡 Skills Demonstrated
 - Data Cleaning and Transformation
@@ -42,7 +42,7 @@ To analyze Starbucks sales data, identify business trends, understand product pe
 - Business Intelligence
 
 👩‍💻 Author
-Darshana Mankar
+Darshna Mankar
 
 
 
